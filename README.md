@@ -1,33 +1,131 @@
-<h1 align="center">Hi 👋, I'm Ujwal Pathak</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<!-- Profile Header -->
+<h1 align="center">Hi, I'm Ujwal Pathak</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ujwal5&label=Profile%20views&color=0e75b6&style=flat" alt="ujwal5" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ujwal5" alt="ujwal5" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/ujwal79616231" target="blank"><img src="https://img.shields.io/twitter/follow/ujwal79616231?logo=twitter&style=for-the-badge" alt="ujwal79616231" /></a> </p>
-
-- 🌱 I’m currently learning **Data Science**
-
-- 👨‍💻 All of my projects are available at [https://ujwalpathakportfolio.my.canva.site/]
-
-- 💬 Ask me about **Python**
-
-- 📫 How to reach me **ujwal.pathak03@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ujwal79616231" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ujwal79616231" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ujwal pathak" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ujwal pathak" height="30" width="40" /></a>
-<a href="https://fb.com/üjwâl pæthäk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="üjwâl pæthäk" height="30" width="40" /></a>
-<a href="https://instagram.com/offx.ujwal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="offx.ujwal" height="30" width="40" /></a>
+<p align="center">
+  Data Science &nbsp;•&nbsp; Backend Development &nbsp;•&nbsp; Operations & Systems
+  <br/>
+  Based in Bangalore, India
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="mailto:ujwal.pathak03@gmail.com">Email</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/ujwalpathak01" target="_blank">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://ujwal5.github.io/Updated-Portfolio/" target="_blank">Portfolio</a> &nbsp;|&nbsp;
+  <a href="https://github.com/ujwal5" target="_blank">GitHub</a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ujwal5&show_icons=true&locale=en&layout=compact" alt="ujwal5" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ujwal5&show_icons=true&locale=en" alt="ujwal5" /></p>
+### About me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ujwal5&" alt="ujwal5" /></p>
+I’m a Computer Science & Electronics graduate and certified Data Science professional, working at the intersection of:
+
+- Data science and analytics  
+- Backend development and systems design  
+- Operations, support, and customer experience (especially in EdTech)
+
+I enjoy turning messy operational data into clear insights, automating repetitive workflows, and building reliable backend services that scale. My recent work includes online reputation management, digital transformation for education businesses, and hands-on backend development with modern tools.
+
+---
+
+### What I’m currently focused on
+
+- Applying machine learning and LLMs to real-world business problems  
+- Strengthening backend engineering skills (APIs, databases, performance)  
+- Building end‑to‑end data projects on AWS and GCP  
+- Contributing to open‑source / collaborating on impactful projects
+
+---
+
+### Technical Skills
+
+#### Languages & Databases
+- Python  
+- SQL, MySQL  
+
+#### Data, ML & AI
+- Data Science & Analytics  
+- Machine Learning Algorithms  
+- Large Language Models (LLMs)  
+- Responsible AI Principles  
+
+#### Cloud & Infrastructure
+- AWS (Solutions Architecture exposure)  
+- Google Cloud Platform (GCP)  
+- Systems Administration & Monitoring  
+
+#### Tools & Platforms
+- Git & GitHub  
+- Workflow Automation  
+- AI Video Creation  
+- Linux-based environments  
+
+---
+
+### Experience Snapshot
+
+- **Operations Associate – Bhanzu**  
+  Managing online reputation, automating feedback workflows, and reporting key performance metrics for decision‑making.
+
+- **Administrator & Marketing Manager – Gyan Edge**  
+  Led digital transformation (website, social media, marketing automation), improved customer workflows, and used analytics to track campaign performance.
+
+- **Backend Developer Intern – Vmoksha Technologies**  
+  Worked on backend systems, database design, API development, and performance optimization in a team environment.
+
+- **Technical Support Specialist – PSS Coaching Center**  
+  Managed complete technical infrastructure for an educational platform with 99% uptime, including troubleshooting and proactive monitoring.
+
+---
+
+### Education & Certifications
+
+- **B.Sc. in Computer Science & Electronics** – Government Science College, Bangalore  
+- **Data Science Certification Program** – ExcelR Institute  
+
+Selected certifications:
+
+- Responsible AI: Applying AI Principles with Google Cloud (Google Cloud)  
+- Introduction to Large Language Models (Google Cloud)  
+- Python for Machine Learning  
+- AWS APAC Solutions Architecture Job Simulation  
+- Data Science & AWS  
+
+---
+
+### Projects
+
+Some ideas of how I typically work on projects:
+
+- End‑to‑end data pipelines: data collection → cleaning → feature engineering → model training → evaluation → simple API or dashboard  
+- Backend services: REST APIs with authentication, logging, and database integration  
+- Operations tooling: scripts and automations to monitor systems, process feedback, or generate reports
+
+You can explore my repositories here: [@ujwal5](https://github.com/ujwal5).  
+(Feel free to check back as I keep adding more data, ML, and backend projects.)
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=ujwal5&show_icons=true&theme=github_dark&hide_border=true"
+    alt="Ujwal's GitHub stats"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujwal5&layout=compact&theme=github_dark&hide_border=true"
+    alt="Top languages"
+  />
+</p>
+
+---
+
+### How to reach me
+
+- Email: **ujwal.pathak03@gmail.com**  
+- LinkedIn: [linkedin.com/in/ujwalpathak01](https://www.linkedin.com/in/ujwalpathak01)  
+- Portfolio: [ujwal5.github.io/Updated-Portfolio](https://ujwal5.github.io/Updated-Portfolio/)
