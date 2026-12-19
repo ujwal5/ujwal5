@@ -1,131 +1,61 @@
-<!-- Profile Header -->
 <h1 align="center">Hi, I'm Ujwal Pathak</h1>
 
 <p align="center">
-  Data Science &nbsp;•&nbsp; Backend Development &nbsp;•&nbsp; Operations & Systems
-  <br/>
-  Based in Bangalore, India
+  <strong>Senior Analyst | IT Operations &amp; Infrastructure Support</strong><br/>
+  ServiceNow &nbsp;•&nbsp; Active Directory &nbsp;•&nbsp; Incident &amp; SLA Management &nbsp;•&nbsp; Python, MySQL, Data Analysis<br/>
+  Bengaluru, India
 </p>
 
 <p align="center">
-  <a href="mailto:ujwal.pathak03@gmail.com">Email</a> &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/ujwalpathak01" target="_blank">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="https://ujwal5.github.io/Updated-Portfolio/" target="_blank">Portfolio</a> &nbsp;|&nbsp;
-  <a href="https://github.com/ujwal5" target="_blank">GitHub</a>
+  <a href="https://muse.ai/s/portfolio-website-cxi7lqif8x0rw/G-uqab2lGUiL_KISAKUaT90uvUAAkaG6z24-NZc38EQ">Portfolio</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/ujwal-pathak-4233241b4">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://www.youtube.com/@RainbowTunesKidsOfficial">YouTube — Rainbow Tunes Kids</a> &nbsp;|&nbsp;
+  <a href="mailto:ujwal.pathak03@gmail.com">Email</a>
 </p>
 
 ---
 
-### About me
+### About
 
-I’m a Computer Science & Electronics graduate and certified Data Science professional, working at the intersection of:
+I work in IT operations and infrastructure support, helping teams keep services reliable, secure, and responsive. My day-to-day focus is incident and request management, SLA tracking, user access and identity support, and clear escalation and root-cause follow-through.
 
-- Data science and analytics  
-- Backend development and systems design  
-- Operations, support, and customer experience (especially in EdTech)
+Alongside operations, I build practical tools with Python, MySQL, and data analysis — turning operational data into dashboards, automating repetitive workflows, and creating helpdesk and voice-assistant prototypes that make support faster and easier to use.
 
-I enjoy turning messy operational data into clear insights, automating repetitive workflows, and building reliable backend services that scale. My recent work includes online reputation management, digital transformation for education businesses, and hands-on backend development with modern tools.
-
----
-
-### What I’m currently focused on
-
-- Applying machine learning and LLMs to real-world business problems  
-- Strengthening backend engineering skills (APIs, databases, performance)  
-- Building end‑to‑end data projects on AWS and GCP  
-- Contributing to open‑source / collaborating on impactful projects
+- **Focus:** IT Operations, Infrastructure Support, ServiceNow, Active Directory
+- **Strengths:** Incident &amp; SLA management, troubleshooting, escalation handling, reporting
+- **Building:** Data dashboards, support automation, and AI-assisted helpdesk tools
+- **Also creating:** Original kids' songs and nursery rhymes on [Rainbow Tunes Kids](https://www.youtube.com/@RainbowTunesKidsOfficial)
 
 ---
 
-### Technical Skills
+### Skills
 
-#### Languages & Databases
-- Python  
-- SQL, MySQL  
-
-#### Data, ML & AI
-- Data Science & Analytics  
-- Machine Learning Algorithms  
-- Large Language Models (LLMs)  
-- Responsible AI Principles  
-
-#### Cloud & Infrastructure
-- AWS (Solutions Architecture exposure)  
-- Google Cloud Platform (GCP)  
-- Systems Administration & Monitoring  
-
-#### Tools & Platforms
-- Git & GitHub  
-- Workflow Automation  
-- AI Video Creation  
-- Linux-based environments  
+| Area | Skills |
+| --- | --- |
+| IT Operations &amp; Support | Incident Management, SLA Management, ServiceNow, Escalation Handling, Root Cause Analysis |
+| Identity &amp; Infrastructure | Active Directory, User Access Management, Infrastructure Support, Troubleshooting |
+| Data &amp; Programming | Python, MySQL, SQL, Data Analysis, Reporting &amp; Dashboards |
+| Tools &amp; Platforms | Git &amp; GitHub, HTML, CSS, JavaScript, Workflow Automation |
 
 ---
 
-### Experience Snapshot
+### Featured Projects
 
-- **Operations Associate – Bhanzu**  
-  Managing online reputation, automating feedback workflows, and reporting key performance metrics for decision‑making.
+#### [Incident &amp; SLA Analytics Dashboard](https://github.com/ujwal5/incident-sla-analytics-dashboard)
+IT operations incident and SLA analytics dashboard with KPI cards, charts, filters, RCA insights, and CSV export. Built with synthetic sample data.
 
-- **Administrator & Marketing Manager – Gyan Edge**  
-  Led digital transformation (website, social media, marketing automation), improved customer workflows, and used analytics to track campaign performance.
+#### [IT Helpdesk AI Assistant](https://github.com/ujwal5/it-helpdesk-ai-assistant)
+IT helpdesk assistant with guided troubleshooting, an SLA priority matrix, escalation checklist, knowledge articles, and a ServiceNow ticket draft generator. No credential collection.
 
-- **Backend Developer Intern – Vmoksha Technologies**  
-  Worked on backend systems, database design, API development, and performance optimization in a team environment.
-
-- **Technical Support Specialist – PSS Coaching Center**  
-  Managed complete technical infrastructure for an educational platform with 99% uptime, including troubleshooting and proactive monitoring.
+#### [Friday / Jarvis Voice Assistant](https://github.com/ujwal5/friday-jarvis-voice-assistant)
+Iron Man-inspired Friday/Jarvis voice assistant HUD built with HTML, CSS, and vanilla JavaScript, using the Web Speech API for voice input and output, auto-listen, and interruption handling.
 
 ---
 
-### Education & Certifications
+### Connect
 
-- **B.Sc. in Computer Science & Electronics** – Government Science College, Bangalore  
-- **Data Science Certification Program** – ExcelR Institute  
-
-Selected certifications:
-
-- Responsible AI: Applying AI Principles with Google Cloud (Google Cloud)  
-- Introduction to Large Language Models (Google Cloud)  
-- Python for Machine Learning  
-- AWS APAC Solutions Architecture Job Simulation  
-- Data Science & AWS  
-
----
-
-### Projects
-
-Some ideas of how I typically work on projects:
-
-- End‑to‑end data pipelines: data collection → cleaning → feature engineering → model training → evaluation → simple API or dashboard  
-- Backend services: REST APIs with authentication, logging, and database integration  
-- Operations tooling: scripts and automations to monitor systems, process feedback, or generate reports
-
-You can explore my repositories here: [@ujwal5](https://github.com/ujwal5).  
-(Feel free to check back as I keep adding more data, ML, and backend projects.)
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=ujwal5&show_icons=true&theme=github_dark&hide_border=true"
-    alt="Ujwal's GitHub stats"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujwal5&layout=compact&theme=github_dark&hide_border=true"
-    alt="Top languages"
-  />
-</p>
-
----
-
-### How to reach me
-
-- Email: **ujwal.pathak03@gmail.com**  
-- LinkedIn: [linkedin.com/in/ujwalpathak01](https://www.linkedin.com/in/ujwalpathak01)  
-- Portfolio: [ujwal5.github.io/Updated-Portfolio](https://ujwal5.github.io/Updated-Portfolio/)
+- **Portfolio:** [View my portfolio](https://muse.ai/s/portfolio-website-cxi7lqif8x0rw/G-uqab2lGUiL_KISAKUaT90uvUAAkaG6z24-NZc38EQ)
+- **LinkedIn:** [linkedin.com/in/ujwal-pathak-4233241b4](https://www.linkedin.com/in/ujwal-pathak-4233241b4)
+- **YouTube:** [Rainbow Tunes Kids](https://www.youtube.com/@RainbowTunesKidsOfficial) — original kids' songs and nursery rhymes
+- **Email:** [ujwal.pathak03@gmail.com](mailto:ujwal.pathak03@gmail.com)
+- **GitHub:** [@ujwal5](https://github.com/ujwal5)
