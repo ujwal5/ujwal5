@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://muse.ai/s/portfolio-website-cxi7lqif8x0rw/G-uqab2lGUiL_KISAKUaT90uvUAAkaG6z24-NZc38EQ">Portfolio</a> &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/ujwal-pathak-4233241b4">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/ujwalpathak01/">LinkedIn</a> &nbsp;|&nbsp;
   <a href="https://www.youtube.com/@RainbowTunesKidsOfficial">YouTube — Rainbow Tunes Kids</a> &nbsp;|&nbsp;
   <a href="mailto:ujwal.pathak03@gmail.com">Email</a>
 </p>
@@ -55,7 +55,7 @@ Iron Man-inspired Friday/Jarvis voice assistant HUD built with HTML, CSS, and va
 ### Connect
 
 - **Portfolio:** [View my portfolio](https://muse.ai/s/portfolio-website-cxi7lqif8x0rw/G-uqab2lGUiL_KISAKUaT90uvUAAkaG6z24-NZc38EQ)
-- **LinkedIn:** [linkedin.com/in/ujwal-pathak-4233241b4](https://www.linkedin.com/in/ujwal-pathak-4233241b4)
+- **LinkedIn:** [linkedin.com/in/ujwalpathak01](https://www.linkedin.com/in/ujwalpathak01/)
 - **YouTube:** [Rainbow Tunes Kids](https://www.youtube.com/@RainbowTunesKidsOfficial) — original kids' songs and nursery rhymes
 - **Email:** [ujwal.pathak03@gmail.com](mailto:ujwal.pathak03@gmail.com)
 - **GitHub:** [@ujwal5](https://github.com/ujwal5)
